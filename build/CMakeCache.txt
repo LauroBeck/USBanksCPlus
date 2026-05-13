@@ -148,13 +148,16 @@ CMAKE_PROJECT_DESCRIPTION:STATIC=
 CMAKE_PROJECT_HOMEPAGE_URL:STATIC=
 
 //Value Computed by CMake
-CMAKE_PROJECT_NAME:STATIC=StargateFederation
+CMAKE_PROJECT_NAME:STATIC=StargateOracle
 
 //Path to a program.
 CMAKE_RANLIB:FILEPATH=/usr/bin/ranlib
 
 //Path to a program.
 CMAKE_READELF:FILEPATH=/usr/bin/readelf
+
+//No help, variable specified on the command line.
+CMAKE_RUNTIME_OUTPUT_DIRECTORY:UNINITIALIZED=./bin
 
 //Flags used by the linker during the creation of shared libraries
 // during all build types.
@@ -216,13 +219,13 @@ CMAKE_TAPI:FILEPATH=CMAKE_TAPI-NOTFOUND
 CMAKE_VERBOSE_MAKEFILE:BOOL=FALSE
 
 //Value Computed by CMake
-StargateFederation_BINARY_DIR:STATIC=/home/laurobeck/StargateOracle/build
+StargateOracle_BINARY_DIR:STATIC=/home/laurobeck/StargateOracle/build
 
 //Value Computed by CMake
-StargateFederation_IS_TOP_LEVEL:STATIC=ON
+StargateOracle_IS_TOP_LEVEL:STATIC=ON
 
 //Value Computed by CMake
-StargateFederation_SOURCE_DIR:STATIC=/home/laurobeck/StargateOracle
+StargateOracle_SOURCE_DIR:STATIC=/home/laurobeck/StargateOracle
 
 
 ########################

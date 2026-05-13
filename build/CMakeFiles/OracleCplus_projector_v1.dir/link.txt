@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/OracleCplus_projector_v1.dir/link.d CMakeFiles/OracleCplus_projector_v1.dir/STARGATE_PROJECTOR_V1.CPP.o -o bin/OracleCplus_projector_v1

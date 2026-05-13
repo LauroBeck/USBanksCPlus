@@ -1,1 +1,0 @@
-/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/OracleCplus_bloomberg_v2.dir/link.d CMakeFiles/OracleCplus_bloomberg_v2.dir/BLOOMBERG_BQL_VALIDATION_V2.CPP.o -o bin/OracleCplus_bloomberg_v2

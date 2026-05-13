@@ -137,19 +137,6 @@ set(CMAKE_MAKEFILE_PRODUCTS
 
 # Dependency information for all targets:
 set(CMAKE_DEPEND_INFO_FILES
-  "CMakeFiles/OracleCplus_BNY_node.dir/DependInfo.cmake"
-  "CMakeFiles/OracleCplus_JPM_node.dir/DependInfo.cmake"
-  "CMakeFiles/OracleCplus_MS_node.dir/DependInfo.cmake"
-  "CMakeFiles/OracleCplus_WFC_node.dir/DependInfo.cmake"
-  "CMakeFiles/OracleCplus_NU_node.dir/DependInfo.cmake"
-  "CMakeFiles/OracleCplus_C6_node.dir/DependInfo.cmake"
-  "CMakeFiles/OracleCplus_BAC_node.dir/DependInfo.cmake"
-  "CMakeFiles/OracleCplus_ITUB_node.dir/DependInfo.cmake"
-  "CMakeFiles/OracleCplus_BTG_node.dir/DependInfo.cmake"
-  "CMakeFiles/OracleCplus_BBAS_node.dir/DependInfo.cmake"
-  "CMakeFiles/OracleCplus_C_node.dir/DependInfo.cmake"
-  "CMakeFiles/OracleCplus_bloomberg_v1.dir/DependInfo.cmake"
-  "CMakeFiles/OracleCplus_bloomberg_v2.dir/DependInfo.cmake"
-  "CMakeFiles/OracleCplus_sp_validator.dir/DependInfo.cmake"
-  "CMakeFiles/OracleCplus_trinity_engine.dir/DependInfo.cmake"
+  "CMakeFiles/OracleCplus_projector_v1.dir/DependInfo.cmake"
+  "CMakeFiles/OracleCplus_divergence_monitor.dir/DependInfo.cmake"
   )
