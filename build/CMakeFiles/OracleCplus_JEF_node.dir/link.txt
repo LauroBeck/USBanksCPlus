@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/OracleCplus_JEF_node.dir/link.d CMakeFiles/OracleCplus_JEF_node.dir/STAREGATE_BANKING_15.CPP.o -o bin/OracleCplus_JEF_node

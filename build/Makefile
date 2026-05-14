@@ -142,6 +142,279 @@ OracleCplus_divergence_monitor/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_divergence_monitor.dir/build.make CMakeFiles/OracleCplus_divergence_monitor.dir/build
 .PHONY : OracleCplus_divergence_monitor/fast
 
+#=============================================================================
+# Target rules for targets named OracleCplus_BNY_node
+
+# Build rule for target.
+OracleCplus_BNY_node: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 OracleCplus_BNY_node
+.PHONY : OracleCplus_BNY_node
+
+# fast build rule for target.
+OracleCplus_BNY_node/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_BNY_node.dir/build.make CMakeFiles/OracleCplus_BNY_node.dir/build
+.PHONY : OracleCplus_BNY_node/fast
+
+#=============================================================================
+# Target rules for targets named OracleCplus_JPM_node
+
+# Build rule for target.
+OracleCplus_JPM_node: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 OracleCplus_JPM_node
+.PHONY : OracleCplus_JPM_node
+
+# fast build rule for target.
+OracleCplus_JPM_node/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_JPM_node.dir/build.make CMakeFiles/OracleCplus_JPM_node.dir/build
+.PHONY : OracleCplus_JPM_node/fast
+
+#=============================================================================
+# Target rules for targets named OracleCplus_MS_node
+
+# Build rule for target.
+OracleCplus_MS_node: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 OracleCplus_MS_node
+.PHONY : OracleCplus_MS_node
+
+# fast build rule for target.
+OracleCplus_MS_node/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_MS_node.dir/build.make CMakeFiles/OracleCplus_MS_node.dir/build
+.PHONY : OracleCplus_MS_node/fast
+
+#=============================================================================
+# Target rules for targets named OracleCplus_WFC_node
+
+# Build rule for target.
+OracleCplus_WFC_node: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 OracleCplus_WFC_node
+.PHONY : OracleCplus_WFC_node
+
+# fast build rule for target.
+OracleCplus_WFC_node/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_WFC_node.dir/build.make CMakeFiles/OracleCplus_WFC_node.dir/build
+.PHONY : OracleCplus_WFC_node/fast
+
+#=============================================================================
+# Target rules for targets named OracleCplus_JEF_node
+
+# Build rule for target.
+OracleCplus_JEF_node: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 OracleCplus_JEF_node
+.PHONY : OracleCplus_JEF_node
+
+# fast build rule for target.
+OracleCplus_JEF_node/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_JEF_node.dir/build.make CMakeFiles/OracleCplus_JEF_node.dir/build
+.PHONY : OracleCplus_JEF_node/fast
+
+#=============================================================================
+# Target rules for targets named OracleCplus_BAC_node
+
+# Build rule for target.
+OracleCplus_BAC_node: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 OracleCplus_BAC_node
+.PHONY : OracleCplus_BAC_node
+
+# fast build rule for target.
+OracleCplus_BAC_node/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_BAC_node.dir/build.make CMakeFiles/OracleCplus_BAC_node.dir/build
+.PHONY : OracleCplus_BAC_node/fast
+
+#=============================================================================
+# Target rules for targets named OracleCplus_C_node
+
+# Build rule for target.
+OracleCplus_C_node: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 OracleCplus_C_node
+.PHONY : OracleCplus_C_node
+
+# fast build rule for target.
+OracleCplus_C_node/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_C_node.dir/build.make CMakeFiles/OracleCplus_C_node.dir/build
+.PHONY : OracleCplus_C_node/fast
+
+#=============================================================================
+# Target rules for targets named OracleCplus_NU_node
+
+# Build rule for target.
+OracleCplus_NU_node: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 OracleCplus_NU_node
+.PHONY : OracleCplus_NU_node
+
+# fast build rule for target.
+OracleCplus_NU_node/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_NU_node.dir/build.make CMakeFiles/OracleCplus_NU_node.dir/build
+.PHONY : OracleCplus_NU_node/fast
+
+#=============================================================================
+# Target rules for targets named OracleCplus_C6_node
+
+# Build rule for target.
+OracleCplus_C6_node: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 OracleCplus_C6_node
+.PHONY : OracleCplus_C6_node
+
+# fast build rule for target.
+OracleCplus_C6_node/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_C6_node.dir/build.make CMakeFiles/OracleCplus_C6_node.dir/build
+.PHONY : OracleCplus_C6_node/fast
+
+#=============================================================================
+# Target rules for targets named OracleCplus_ITUB_node
+
+# Build rule for target.
+OracleCplus_ITUB_node: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 OracleCplus_ITUB_node
+.PHONY : OracleCplus_ITUB_node
+
+# fast build rule for target.
+OracleCplus_ITUB_node/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_ITUB_node.dir/build.make CMakeFiles/OracleCplus_ITUB_node.dir/build
+.PHONY : OracleCplus_ITUB_node/fast
+
+#=============================================================================
+# Target rules for targets named OracleCplus_BTG_node
+
+# Build rule for target.
+OracleCplus_BTG_node: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 OracleCplus_BTG_node
+.PHONY : OracleCplus_BTG_node
+
+# fast build rule for target.
+OracleCplus_BTG_node/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_BTG_node.dir/build.make CMakeFiles/OracleCplus_BTG_node.dir/build
+.PHONY : OracleCplus_BTG_node/fast
+
+#=============================================================================
+# Target rules for targets named OracleCplus_BBAS_node
+
+# Build rule for target.
+OracleCplus_BBAS_node: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 OracleCplus_BBAS_node
+.PHONY : OracleCplus_BBAS_node
+
+# fast build rule for target.
+OracleCplus_BBAS_node/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_BBAS_node.dir/build.make CMakeFiles/OracleCplus_BBAS_node.dir/build
+.PHONY : OracleCplus_BBAS_node/fast
+
+#=============================================================================
+# Target rules for targets named OracleCplus_BOE_node
+
+# Build rule for target.
+OracleCplus_BOE_node: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 OracleCplus_BOE_node
+.PHONY : OracleCplus_BOE_node
+
+# fast build rule for target.
+OracleCplus_BOE_node/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_BOE_node.dir/build.make CMakeFiles/OracleCplus_BOE_node.dir/build
+.PHONY : OracleCplus_BOE_node/fast
+
+#=============================================================================
+# Target rules for targets named OracleCplus_HSBC_node
+
+# Build rule for target.
+OracleCplus_HSBC_node: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 OracleCplus_HSBC_node
+.PHONY : OracleCplus_HSBC_node
+
+# fast build rule for target.
+OracleCplus_HSBC_node/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_HSBC_node.dir/build.make CMakeFiles/OracleCplus_HSBC_node.dir/build
+.PHONY : OracleCplus_HSBC_node/fast
+
+#=============================================================================
+# Target rules for targets named OracleCplus_BOSTON_node
+
+# Build rule for target.
+OracleCplus_BOSTON_node: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 OracleCplus_BOSTON_node
+.PHONY : OracleCplus_BOSTON_node
+
+# fast build rule for target.
+OracleCplus_BOSTON_node/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_BOSTON_node.dir/build.make CMakeFiles/OracleCplus_BOSTON_node.dir/build
+.PHONY : OracleCplus_BOSTON_node/fast
+
+LATAM_Banking_Node.o: LATAM_Banking_Node.cpp.o
+.PHONY : LATAM_Banking_Node.o
+
+# target to build an object file
+LATAM_Banking_Node.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_NU_node.dir/build.make CMakeFiles/OracleCplus_NU_node.dir/LATAM_Banking_Node.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_C6_node.dir/build.make CMakeFiles/OracleCplus_C6_node.dir/LATAM_Banking_Node.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_ITUB_node.dir/build.make CMakeFiles/OracleCplus_ITUB_node.dir/LATAM_Banking_Node.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_BTG_node.dir/build.make CMakeFiles/OracleCplus_BTG_node.dir/LATAM_Banking_Node.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_BBAS_node.dir/build.make CMakeFiles/OracleCplus_BBAS_node.dir/LATAM_Banking_Node.cpp.o
+.PHONY : LATAM_Banking_Node.cpp.o
+
+LATAM_Banking_Node.i: LATAM_Banking_Node.cpp.i
+.PHONY : LATAM_Banking_Node.i
+
+# target to preprocess a source file
+LATAM_Banking_Node.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_NU_node.dir/build.make CMakeFiles/OracleCplus_NU_node.dir/LATAM_Banking_Node.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_C6_node.dir/build.make CMakeFiles/OracleCplus_C6_node.dir/LATAM_Banking_Node.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_ITUB_node.dir/build.make CMakeFiles/OracleCplus_ITUB_node.dir/LATAM_Banking_Node.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_BTG_node.dir/build.make CMakeFiles/OracleCplus_BTG_node.dir/LATAM_Banking_Node.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_BBAS_node.dir/build.make CMakeFiles/OracleCplus_BBAS_node.dir/LATAM_Banking_Node.cpp.i
+.PHONY : LATAM_Banking_Node.cpp.i
+
+LATAM_Banking_Node.s: LATAM_Banking_Node.cpp.s
+.PHONY : LATAM_Banking_Node.s
+
+# target to generate assembly for a file
+LATAM_Banking_Node.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_NU_node.dir/build.make CMakeFiles/OracleCplus_NU_node.dir/LATAM_Banking_Node.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_C6_node.dir/build.make CMakeFiles/OracleCplus_C6_node.dir/LATAM_Banking_Node.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_ITUB_node.dir/build.make CMakeFiles/OracleCplus_ITUB_node.dir/LATAM_Banking_Node.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_BTG_node.dir/build.make CMakeFiles/OracleCplus_BTG_node.dir/LATAM_Banking_Node.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_BBAS_node.dir/build.make CMakeFiles/OracleCplus_BBAS_node.dir/LATAM_Banking_Node.cpp.s
+.PHONY : LATAM_Banking_Node.cpp.s
+
+STAREGATE_BANKING_15.o: STAREGATE_BANKING_15.CPP.o
+.PHONY : STAREGATE_BANKING_15.o
+
+# target to build an object file
+STAREGATE_BANKING_15.CPP.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_BNY_node.dir/build.make CMakeFiles/OracleCplus_BNY_node.dir/STAREGATE_BANKING_15.CPP.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_JPM_node.dir/build.make CMakeFiles/OracleCplus_JPM_node.dir/STAREGATE_BANKING_15.CPP.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_MS_node.dir/build.make CMakeFiles/OracleCplus_MS_node.dir/STAREGATE_BANKING_15.CPP.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_WFC_node.dir/build.make CMakeFiles/OracleCplus_WFC_node.dir/STAREGATE_BANKING_15.CPP.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_JEF_node.dir/build.make CMakeFiles/OracleCplus_JEF_node.dir/STAREGATE_BANKING_15.CPP.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_BAC_node.dir/build.make CMakeFiles/OracleCplus_BAC_node.dir/STAREGATE_BANKING_15.CPP.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_C_node.dir/build.make CMakeFiles/OracleCplus_C_node.dir/STAREGATE_BANKING_15.CPP.o
+.PHONY : STAREGATE_BANKING_15.CPP.o
+
+STAREGATE_BANKING_15.i: STAREGATE_BANKING_15.CPP.i
+.PHONY : STAREGATE_BANKING_15.i
+
+# target to preprocess a source file
+STAREGATE_BANKING_15.CPP.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_BNY_node.dir/build.make CMakeFiles/OracleCplus_BNY_node.dir/STAREGATE_BANKING_15.CPP.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_JPM_node.dir/build.make CMakeFiles/OracleCplus_JPM_node.dir/STAREGATE_BANKING_15.CPP.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_MS_node.dir/build.make CMakeFiles/OracleCplus_MS_node.dir/STAREGATE_BANKING_15.CPP.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_WFC_node.dir/build.make CMakeFiles/OracleCplus_WFC_node.dir/STAREGATE_BANKING_15.CPP.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_JEF_node.dir/build.make CMakeFiles/OracleCplus_JEF_node.dir/STAREGATE_BANKING_15.CPP.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_BAC_node.dir/build.make CMakeFiles/OracleCplus_BAC_node.dir/STAREGATE_BANKING_15.CPP.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_C_node.dir/build.make CMakeFiles/OracleCplus_C_node.dir/STAREGATE_BANKING_15.CPP.i
+.PHONY : STAREGATE_BANKING_15.CPP.i
+
+STAREGATE_BANKING_15.s: STAREGATE_BANKING_15.CPP.s
+.PHONY : STAREGATE_BANKING_15.s
+
+# target to generate assembly for a file
+STAREGATE_BANKING_15.CPP.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_BNY_node.dir/build.make CMakeFiles/OracleCplus_BNY_node.dir/STAREGATE_BANKING_15.CPP.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_JPM_node.dir/build.make CMakeFiles/OracleCplus_JPM_node.dir/STAREGATE_BANKING_15.CPP.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_MS_node.dir/build.make CMakeFiles/OracleCplus_MS_node.dir/STAREGATE_BANKING_15.CPP.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_WFC_node.dir/build.make CMakeFiles/OracleCplus_WFC_node.dir/STAREGATE_BANKING_15.CPP.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_JEF_node.dir/build.make CMakeFiles/OracleCplus_JEF_node.dir/STAREGATE_BANKING_15.CPP.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_BAC_node.dir/build.make CMakeFiles/OracleCplus_BAC_node.dir/STAREGATE_BANKING_15.CPP.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_C_node.dir/build.make CMakeFiles/OracleCplus_C_node.dir/STAREGATE_BANKING_15.CPP.s
+.PHONY : STAREGATE_BANKING_15.CPP.s
+
 STARGATE_DIVERGENCE_MONITOR.o: STARGATE_DIVERGENCE_MONITOR.CPP.o
 .PHONY : STARGATE_DIVERGENCE_MONITOR.o
 
@@ -190,6 +463,36 @@ STARGATE_PROJECTOR_V1.CPP.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_projector_v1.dir/build.make CMakeFiles/OracleCplus_projector_v1.dir/STARGATE_PROJECTOR_V1.CPP.s
 .PHONY : STARGATE_PROJECTOR_V1.CPP.s
 
+TRINITY_SIGNAL_ENGINE.o: TRINITY_SIGNAL_ENGINE.CPP.o
+.PHONY : TRINITY_SIGNAL_ENGINE.o
+
+# target to build an object file
+TRINITY_SIGNAL_ENGINE.CPP.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_BOE_node.dir/build.make CMakeFiles/OracleCplus_BOE_node.dir/TRINITY_SIGNAL_ENGINE.CPP.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_HSBC_node.dir/build.make CMakeFiles/OracleCplus_HSBC_node.dir/TRINITY_SIGNAL_ENGINE.CPP.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_BOSTON_node.dir/build.make CMakeFiles/OracleCplus_BOSTON_node.dir/TRINITY_SIGNAL_ENGINE.CPP.o
+.PHONY : TRINITY_SIGNAL_ENGINE.CPP.o
+
+TRINITY_SIGNAL_ENGINE.i: TRINITY_SIGNAL_ENGINE.CPP.i
+.PHONY : TRINITY_SIGNAL_ENGINE.i
+
+# target to preprocess a source file
+TRINITY_SIGNAL_ENGINE.CPP.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_BOE_node.dir/build.make CMakeFiles/OracleCplus_BOE_node.dir/TRINITY_SIGNAL_ENGINE.CPP.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_HSBC_node.dir/build.make CMakeFiles/OracleCplus_HSBC_node.dir/TRINITY_SIGNAL_ENGINE.CPP.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_BOSTON_node.dir/build.make CMakeFiles/OracleCplus_BOSTON_node.dir/TRINITY_SIGNAL_ENGINE.CPP.i
+.PHONY : TRINITY_SIGNAL_ENGINE.CPP.i
+
+TRINITY_SIGNAL_ENGINE.s: TRINITY_SIGNAL_ENGINE.CPP.s
+.PHONY : TRINITY_SIGNAL_ENGINE.s
+
+# target to generate assembly for a file
+TRINITY_SIGNAL_ENGINE.CPP.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_BOE_node.dir/build.make CMakeFiles/OracleCplus_BOE_node.dir/TRINITY_SIGNAL_ENGINE.CPP.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_HSBC_node.dir/build.make CMakeFiles/OracleCplus_HSBC_node.dir/TRINITY_SIGNAL_ENGINE.CPP.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_BOSTON_node.dir/build.make CMakeFiles/OracleCplus_BOSTON_node.dir/TRINITY_SIGNAL_ENGINE.CPP.s
+.PHONY : TRINITY_SIGNAL_ENGINE.CPP.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -198,14 +501,38 @@ help:
 	@echo "... depend"
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
+	@echo "... OracleCplus_BAC_node"
+	@echo "... OracleCplus_BBAS_node"
+	@echo "... OracleCplus_BNY_node"
+	@echo "... OracleCplus_BOE_node"
+	@echo "... OracleCplus_BOSTON_node"
+	@echo "... OracleCplus_BTG_node"
+	@echo "... OracleCplus_C6_node"
+	@echo "... OracleCplus_C_node"
+	@echo "... OracleCplus_HSBC_node"
+	@echo "... OracleCplus_ITUB_node"
+	@echo "... OracleCplus_JEF_node"
+	@echo "... OracleCplus_JPM_node"
+	@echo "... OracleCplus_MS_node"
+	@echo "... OracleCplus_NU_node"
+	@echo "... OracleCplus_WFC_node"
 	@echo "... OracleCplus_divergence_monitor"
 	@echo "... OracleCplus_projector_v1"
+	@echo "... LATAM_Banking_Node.o"
+	@echo "... LATAM_Banking_Node.i"
+	@echo "... LATAM_Banking_Node.s"
+	@echo "... STAREGATE_BANKING_15.o"
+	@echo "... STAREGATE_BANKING_15.i"
+	@echo "... STAREGATE_BANKING_15.s"
 	@echo "... STARGATE_DIVERGENCE_MONITOR.o"
 	@echo "... STARGATE_DIVERGENCE_MONITOR.i"
 	@echo "... STARGATE_DIVERGENCE_MONITOR.s"
 	@echo "... STARGATE_PROJECTOR_V1.o"
 	@echo "... STARGATE_PROJECTOR_V1.i"
 	@echo "... STARGATE_PROJECTOR_V1.s"
+	@echo "... TRINITY_SIGNAL_ENGINE.o"
+	@echo "... TRINITY_SIGNAL_ENGINE.i"
+	@echo "... TRINITY_SIGNAL_ENGINE.s"
 .PHONY : help
 
 

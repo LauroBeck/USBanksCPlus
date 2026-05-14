@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/OracleCplus_BNY_node.dir/link.d CMakeFiles/OracleCplus_BNY_node.dir/STAREGATE_BANKING_15.CPP.o -o bin/OracleCplus_BNY_node

@@ -65,11 +65,41 @@ CMAKE_BINARY_DIR = /home/laurobeck/StargateOracle/build
 # The main recursive "all" target.
 all: CMakeFiles/OracleCplus_projector_v1.dir/all
 all: CMakeFiles/OracleCplus_divergence_monitor.dir/all
+all: CMakeFiles/OracleCplus_BNY_node.dir/all
+all: CMakeFiles/OracleCplus_JPM_node.dir/all
+all: CMakeFiles/OracleCplus_MS_node.dir/all
+all: CMakeFiles/OracleCplus_WFC_node.dir/all
+all: CMakeFiles/OracleCplus_JEF_node.dir/all
+all: CMakeFiles/OracleCplus_BAC_node.dir/all
+all: CMakeFiles/OracleCplus_C_node.dir/all
+all: CMakeFiles/OracleCplus_NU_node.dir/all
+all: CMakeFiles/OracleCplus_C6_node.dir/all
+all: CMakeFiles/OracleCplus_ITUB_node.dir/all
+all: CMakeFiles/OracleCplus_BTG_node.dir/all
+all: CMakeFiles/OracleCplus_BBAS_node.dir/all
+all: CMakeFiles/OracleCplus_BOE_node.dir/all
+all: CMakeFiles/OracleCplus_HSBC_node.dir/all
+all: CMakeFiles/OracleCplus_BOSTON_node.dir/all
 .PHONY : all
 
 # The main recursive "codegen" target.
 codegen: CMakeFiles/OracleCplus_projector_v1.dir/codegen
 codegen: CMakeFiles/OracleCplus_divergence_monitor.dir/codegen
+codegen: CMakeFiles/OracleCplus_BNY_node.dir/codegen
+codegen: CMakeFiles/OracleCplus_JPM_node.dir/codegen
+codegen: CMakeFiles/OracleCplus_MS_node.dir/codegen
+codegen: CMakeFiles/OracleCplus_WFC_node.dir/codegen
+codegen: CMakeFiles/OracleCplus_JEF_node.dir/codegen
+codegen: CMakeFiles/OracleCplus_BAC_node.dir/codegen
+codegen: CMakeFiles/OracleCplus_C_node.dir/codegen
+codegen: CMakeFiles/OracleCplus_NU_node.dir/codegen
+codegen: CMakeFiles/OracleCplus_C6_node.dir/codegen
+codegen: CMakeFiles/OracleCplus_ITUB_node.dir/codegen
+codegen: CMakeFiles/OracleCplus_BTG_node.dir/codegen
+codegen: CMakeFiles/OracleCplus_BBAS_node.dir/codegen
+codegen: CMakeFiles/OracleCplus_BOE_node.dir/codegen
+codegen: CMakeFiles/OracleCplus_HSBC_node.dir/codegen
+codegen: CMakeFiles/OracleCplus_BOSTON_node.dir/codegen
 .PHONY : codegen
 
 # The main recursive "preinstall" target.
@@ -79,6 +109,21 @@ preinstall:
 # The main recursive "clean" target.
 clean: CMakeFiles/OracleCplus_projector_v1.dir/clean
 clean: CMakeFiles/OracleCplus_divergence_monitor.dir/clean
+clean: CMakeFiles/OracleCplus_BNY_node.dir/clean
+clean: CMakeFiles/OracleCplus_JPM_node.dir/clean
+clean: CMakeFiles/OracleCplus_MS_node.dir/clean
+clean: CMakeFiles/OracleCplus_WFC_node.dir/clean
+clean: CMakeFiles/OracleCplus_JEF_node.dir/clean
+clean: CMakeFiles/OracleCplus_BAC_node.dir/clean
+clean: CMakeFiles/OracleCplus_C_node.dir/clean
+clean: CMakeFiles/OracleCplus_NU_node.dir/clean
+clean: CMakeFiles/OracleCplus_C6_node.dir/clean
+clean: CMakeFiles/OracleCplus_ITUB_node.dir/clean
+clean: CMakeFiles/OracleCplus_BTG_node.dir/clean
+clean: CMakeFiles/OracleCplus_BBAS_node.dir/clean
+clean: CMakeFiles/OracleCplus_BOE_node.dir/clean
+clean: CMakeFiles/OracleCplus_HSBC_node.dir/clean
+clean: CMakeFiles/OracleCplus_BOSTON_node.dir/clean
 .PHONY : clean
 
 #=============================================================================
@@ -88,7 +133,7 @@ clean: CMakeFiles/OracleCplus_divergence_monitor.dir/clean
 CMakeFiles/OracleCplus_projector_v1.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_projector_v1.dir/build.make CMakeFiles/OracleCplus_projector_v1.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_projector_v1.dir/build.make CMakeFiles/OracleCplus_projector_v1.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/laurobeck/StargateOracle/build/CMakeFiles --progress-num=3,4 "Built target OracleCplus_projector_v1"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/laurobeck/StargateOracle/build/CMakeFiles --progress-num=33,34 "Built target OracleCplus_projector_v1"
 .PHONY : CMakeFiles/OracleCplus_projector_v1.dir/all
 
 # Build rule for subdir invocation for target.
@@ -105,7 +150,7 @@ OracleCplus_projector_v1: CMakeFiles/OracleCplus_projector_v1.dir/rule
 # codegen rule for target.
 CMakeFiles/OracleCplus_projector_v1.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_projector_v1.dir/build.make CMakeFiles/OracleCplus_projector_v1.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/laurobeck/StargateOracle/build/CMakeFiles --progress-num=3,4 "Finished codegen for target OracleCplus_projector_v1"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/laurobeck/StargateOracle/build/CMakeFiles --progress-num=33,34 "Finished codegen for target OracleCplus_projector_v1"
 .PHONY : CMakeFiles/OracleCplus_projector_v1.dir/codegen
 
 # clean rule for target.
@@ -120,7 +165,7 @@ CMakeFiles/OracleCplus_projector_v1.dir/clean:
 CMakeFiles/OracleCplus_divergence_monitor.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_divergence_monitor.dir/build.make CMakeFiles/OracleCplus_divergence_monitor.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_divergence_monitor.dir/build.make CMakeFiles/OracleCplus_divergence_monitor.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/laurobeck/StargateOracle/build/CMakeFiles --progress-num=1,2 "Built target OracleCplus_divergence_monitor"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/laurobeck/StargateOracle/build/CMakeFiles --progress-num=31,32 "Built target OracleCplus_divergence_monitor"
 .PHONY : CMakeFiles/OracleCplus_divergence_monitor.dir/all
 
 # Build rule for subdir invocation for target.
@@ -137,13 +182,493 @@ OracleCplus_divergence_monitor: CMakeFiles/OracleCplus_divergence_monitor.dir/ru
 # codegen rule for target.
 CMakeFiles/OracleCplus_divergence_monitor.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_divergence_monitor.dir/build.make CMakeFiles/OracleCplus_divergence_monitor.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/laurobeck/StargateOracle/build/CMakeFiles --progress-num=1,2 "Finished codegen for target OracleCplus_divergence_monitor"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/laurobeck/StargateOracle/build/CMakeFiles --progress-num=31,32 "Finished codegen for target OracleCplus_divergence_monitor"
 .PHONY : CMakeFiles/OracleCplus_divergence_monitor.dir/codegen
 
 # clean rule for target.
 CMakeFiles/OracleCplus_divergence_monitor.dir/clean:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_divergence_monitor.dir/build.make CMakeFiles/OracleCplus_divergence_monitor.dir/clean
 .PHONY : CMakeFiles/OracleCplus_divergence_monitor.dir/clean
+
+#=============================================================================
+# Target rules for target CMakeFiles/OracleCplus_BNY_node.dir
+
+# All Build rule for target.
+CMakeFiles/OracleCplus_BNY_node.dir/all:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_BNY_node.dir/build.make CMakeFiles/OracleCplus_BNY_node.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_BNY_node.dir/build.make CMakeFiles/OracleCplus_BNY_node.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/laurobeck/StargateOracle/build/CMakeFiles --progress-num=5,6 "Built target OracleCplus_BNY_node"
+.PHONY : CMakeFiles/OracleCplus_BNY_node.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/OracleCplus_BNY_node.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/laurobeck/StargateOracle/build/CMakeFiles 2
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/OracleCplus_BNY_node.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/laurobeck/StargateOracle/build/CMakeFiles 0
+.PHONY : CMakeFiles/OracleCplus_BNY_node.dir/rule
+
+# Convenience name for target.
+OracleCplus_BNY_node: CMakeFiles/OracleCplus_BNY_node.dir/rule
+.PHONY : OracleCplus_BNY_node
+
+# codegen rule for target.
+CMakeFiles/OracleCplus_BNY_node.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_BNY_node.dir/build.make CMakeFiles/OracleCplus_BNY_node.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/laurobeck/StargateOracle/build/CMakeFiles --progress-num=5,6 "Finished codegen for target OracleCplus_BNY_node"
+.PHONY : CMakeFiles/OracleCplus_BNY_node.dir/codegen
+
+# clean rule for target.
+CMakeFiles/OracleCplus_BNY_node.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_BNY_node.dir/build.make CMakeFiles/OracleCplus_BNY_node.dir/clean
+.PHONY : CMakeFiles/OracleCplus_BNY_node.dir/clean
+
+#=============================================================================
+# Target rules for target CMakeFiles/OracleCplus_JPM_node.dir
+
+# All Build rule for target.
+CMakeFiles/OracleCplus_JPM_node.dir/all:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_JPM_node.dir/build.make CMakeFiles/OracleCplus_JPM_node.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_JPM_node.dir/build.make CMakeFiles/OracleCplus_JPM_node.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/laurobeck/StargateOracle/build/CMakeFiles --progress-num=23,24 "Built target OracleCplus_JPM_node"
+.PHONY : CMakeFiles/OracleCplus_JPM_node.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/OracleCplus_JPM_node.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/laurobeck/StargateOracle/build/CMakeFiles 2
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/OracleCplus_JPM_node.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/laurobeck/StargateOracle/build/CMakeFiles 0
+.PHONY : CMakeFiles/OracleCplus_JPM_node.dir/rule
+
+# Convenience name for target.
+OracleCplus_JPM_node: CMakeFiles/OracleCplus_JPM_node.dir/rule
+.PHONY : OracleCplus_JPM_node
+
+# codegen rule for target.
+CMakeFiles/OracleCplus_JPM_node.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_JPM_node.dir/build.make CMakeFiles/OracleCplus_JPM_node.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/laurobeck/StargateOracle/build/CMakeFiles --progress-num=23,24 "Finished codegen for target OracleCplus_JPM_node"
+.PHONY : CMakeFiles/OracleCplus_JPM_node.dir/codegen
+
+# clean rule for target.
+CMakeFiles/OracleCplus_JPM_node.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_JPM_node.dir/build.make CMakeFiles/OracleCplus_JPM_node.dir/clean
+.PHONY : CMakeFiles/OracleCplus_JPM_node.dir/clean
+
+#=============================================================================
+# Target rules for target CMakeFiles/OracleCplus_MS_node.dir
+
+# All Build rule for target.
+CMakeFiles/OracleCplus_MS_node.dir/all:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_MS_node.dir/build.make CMakeFiles/OracleCplus_MS_node.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_MS_node.dir/build.make CMakeFiles/OracleCplus_MS_node.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/laurobeck/StargateOracle/build/CMakeFiles --progress-num=25,26 "Built target OracleCplus_MS_node"
+.PHONY : CMakeFiles/OracleCplus_MS_node.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/OracleCplus_MS_node.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/laurobeck/StargateOracle/build/CMakeFiles 2
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/OracleCplus_MS_node.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/laurobeck/StargateOracle/build/CMakeFiles 0
+.PHONY : CMakeFiles/OracleCplus_MS_node.dir/rule
+
+# Convenience name for target.
+OracleCplus_MS_node: CMakeFiles/OracleCplus_MS_node.dir/rule
+.PHONY : OracleCplus_MS_node
+
+# codegen rule for target.
+CMakeFiles/OracleCplus_MS_node.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_MS_node.dir/build.make CMakeFiles/OracleCplus_MS_node.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/laurobeck/StargateOracle/build/CMakeFiles --progress-num=25,26 "Finished codegen for target OracleCplus_MS_node"
+.PHONY : CMakeFiles/OracleCplus_MS_node.dir/codegen
+
+# clean rule for target.
+CMakeFiles/OracleCplus_MS_node.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_MS_node.dir/build.make CMakeFiles/OracleCplus_MS_node.dir/clean
+.PHONY : CMakeFiles/OracleCplus_MS_node.dir/clean
+
+#=============================================================================
+# Target rules for target CMakeFiles/OracleCplus_WFC_node.dir
+
+# All Build rule for target.
+CMakeFiles/OracleCplus_WFC_node.dir/all:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_WFC_node.dir/build.make CMakeFiles/OracleCplus_WFC_node.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_WFC_node.dir/build.make CMakeFiles/OracleCplus_WFC_node.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/laurobeck/StargateOracle/build/CMakeFiles --progress-num=29,30 "Built target OracleCplus_WFC_node"
+.PHONY : CMakeFiles/OracleCplus_WFC_node.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/OracleCplus_WFC_node.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/laurobeck/StargateOracle/build/CMakeFiles 2
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/OracleCplus_WFC_node.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/laurobeck/StargateOracle/build/CMakeFiles 0
+.PHONY : CMakeFiles/OracleCplus_WFC_node.dir/rule
+
+# Convenience name for target.
+OracleCplus_WFC_node: CMakeFiles/OracleCplus_WFC_node.dir/rule
+.PHONY : OracleCplus_WFC_node
+
+# codegen rule for target.
+CMakeFiles/OracleCplus_WFC_node.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_WFC_node.dir/build.make CMakeFiles/OracleCplus_WFC_node.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/laurobeck/StargateOracle/build/CMakeFiles --progress-num=29,30 "Finished codegen for target OracleCplus_WFC_node"
+.PHONY : CMakeFiles/OracleCplus_WFC_node.dir/codegen
+
+# clean rule for target.
+CMakeFiles/OracleCplus_WFC_node.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_WFC_node.dir/build.make CMakeFiles/OracleCplus_WFC_node.dir/clean
+.PHONY : CMakeFiles/OracleCplus_WFC_node.dir/clean
+
+#=============================================================================
+# Target rules for target CMakeFiles/OracleCplus_JEF_node.dir
+
+# All Build rule for target.
+CMakeFiles/OracleCplus_JEF_node.dir/all:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_JEF_node.dir/build.make CMakeFiles/OracleCplus_JEF_node.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_JEF_node.dir/build.make CMakeFiles/OracleCplus_JEF_node.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/laurobeck/StargateOracle/build/CMakeFiles --progress-num=21,22 "Built target OracleCplus_JEF_node"
+.PHONY : CMakeFiles/OracleCplus_JEF_node.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/OracleCplus_JEF_node.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/laurobeck/StargateOracle/build/CMakeFiles 2
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/OracleCplus_JEF_node.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/laurobeck/StargateOracle/build/CMakeFiles 0
+.PHONY : CMakeFiles/OracleCplus_JEF_node.dir/rule
+
+# Convenience name for target.
+OracleCplus_JEF_node: CMakeFiles/OracleCplus_JEF_node.dir/rule
+.PHONY : OracleCplus_JEF_node
+
+# codegen rule for target.
+CMakeFiles/OracleCplus_JEF_node.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_JEF_node.dir/build.make CMakeFiles/OracleCplus_JEF_node.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/laurobeck/StargateOracle/build/CMakeFiles --progress-num=21,22 "Finished codegen for target OracleCplus_JEF_node"
+.PHONY : CMakeFiles/OracleCplus_JEF_node.dir/codegen
+
+# clean rule for target.
+CMakeFiles/OracleCplus_JEF_node.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_JEF_node.dir/build.make CMakeFiles/OracleCplus_JEF_node.dir/clean
+.PHONY : CMakeFiles/OracleCplus_JEF_node.dir/clean
+
+#=============================================================================
+# Target rules for target CMakeFiles/OracleCplus_BAC_node.dir
+
+# All Build rule for target.
+CMakeFiles/OracleCplus_BAC_node.dir/all:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_BAC_node.dir/build.make CMakeFiles/OracleCplus_BAC_node.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_BAC_node.dir/build.make CMakeFiles/OracleCplus_BAC_node.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/laurobeck/StargateOracle/build/CMakeFiles --progress-num=1,2 "Built target OracleCplus_BAC_node"
+.PHONY : CMakeFiles/OracleCplus_BAC_node.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/OracleCplus_BAC_node.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/laurobeck/StargateOracle/build/CMakeFiles 2
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/OracleCplus_BAC_node.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/laurobeck/StargateOracle/build/CMakeFiles 0
+.PHONY : CMakeFiles/OracleCplus_BAC_node.dir/rule
+
+# Convenience name for target.
+OracleCplus_BAC_node: CMakeFiles/OracleCplus_BAC_node.dir/rule
+.PHONY : OracleCplus_BAC_node
+
+# codegen rule for target.
+CMakeFiles/OracleCplus_BAC_node.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_BAC_node.dir/build.make CMakeFiles/OracleCplus_BAC_node.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/laurobeck/StargateOracle/build/CMakeFiles --progress-num=1,2 "Finished codegen for target OracleCplus_BAC_node"
+.PHONY : CMakeFiles/OracleCplus_BAC_node.dir/codegen
+
+# clean rule for target.
+CMakeFiles/OracleCplus_BAC_node.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_BAC_node.dir/build.make CMakeFiles/OracleCplus_BAC_node.dir/clean
+.PHONY : CMakeFiles/OracleCplus_BAC_node.dir/clean
+
+#=============================================================================
+# Target rules for target CMakeFiles/OracleCplus_C_node.dir
+
+# All Build rule for target.
+CMakeFiles/OracleCplus_C_node.dir/all:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_C_node.dir/build.make CMakeFiles/OracleCplus_C_node.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_C_node.dir/build.make CMakeFiles/OracleCplus_C_node.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/laurobeck/StargateOracle/build/CMakeFiles --progress-num=15,16 "Built target OracleCplus_C_node"
+.PHONY : CMakeFiles/OracleCplus_C_node.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/OracleCplus_C_node.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/laurobeck/StargateOracle/build/CMakeFiles 2
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/OracleCplus_C_node.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/laurobeck/StargateOracle/build/CMakeFiles 0
+.PHONY : CMakeFiles/OracleCplus_C_node.dir/rule
+
+# Convenience name for target.
+OracleCplus_C_node: CMakeFiles/OracleCplus_C_node.dir/rule
+.PHONY : OracleCplus_C_node
+
+# codegen rule for target.
+CMakeFiles/OracleCplus_C_node.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_C_node.dir/build.make CMakeFiles/OracleCplus_C_node.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/laurobeck/StargateOracle/build/CMakeFiles --progress-num=15,16 "Finished codegen for target OracleCplus_C_node"
+.PHONY : CMakeFiles/OracleCplus_C_node.dir/codegen
+
+# clean rule for target.
+CMakeFiles/OracleCplus_C_node.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_C_node.dir/build.make CMakeFiles/OracleCplus_C_node.dir/clean
+.PHONY : CMakeFiles/OracleCplus_C_node.dir/clean
+
+#=============================================================================
+# Target rules for target CMakeFiles/OracleCplus_NU_node.dir
+
+# All Build rule for target.
+CMakeFiles/OracleCplus_NU_node.dir/all:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_NU_node.dir/build.make CMakeFiles/OracleCplus_NU_node.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_NU_node.dir/build.make CMakeFiles/OracleCplus_NU_node.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/laurobeck/StargateOracle/build/CMakeFiles --progress-num=27,28 "Built target OracleCplus_NU_node"
+.PHONY : CMakeFiles/OracleCplus_NU_node.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/OracleCplus_NU_node.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/laurobeck/StargateOracle/build/CMakeFiles 2
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/OracleCplus_NU_node.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/laurobeck/StargateOracle/build/CMakeFiles 0
+.PHONY : CMakeFiles/OracleCplus_NU_node.dir/rule
+
+# Convenience name for target.
+OracleCplus_NU_node: CMakeFiles/OracleCplus_NU_node.dir/rule
+.PHONY : OracleCplus_NU_node
+
+# codegen rule for target.
+CMakeFiles/OracleCplus_NU_node.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_NU_node.dir/build.make CMakeFiles/OracleCplus_NU_node.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/laurobeck/StargateOracle/build/CMakeFiles --progress-num=27,28 "Finished codegen for target OracleCplus_NU_node"
+.PHONY : CMakeFiles/OracleCplus_NU_node.dir/codegen
+
+# clean rule for target.
+CMakeFiles/OracleCplus_NU_node.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_NU_node.dir/build.make CMakeFiles/OracleCplus_NU_node.dir/clean
+.PHONY : CMakeFiles/OracleCplus_NU_node.dir/clean
+
+#=============================================================================
+# Target rules for target CMakeFiles/OracleCplus_C6_node.dir
+
+# All Build rule for target.
+CMakeFiles/OracleCplus_C6_node.dir/all:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_C6_node.dir/build.make CMakeFiles/OracleCplus_C6_node.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_C6_node.dir/build.make CMakeFiles/OracleCplus_C6_node.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/laurobeck/StargateOracle/build/CMakeFiles --progress-num=13,14 "Built target OracleCplus_C6_node"
+.PHONY : CMakeFiles/OracleCplus_C6_node.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/OracleCplus_C6_node.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/laurobeck/StargateOracle/build/CMakeFiles 2
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/OracleCplus_C6_node.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/laurobeck/StargateOracle/build/CMakeFiles 0
+.PHONY : CMakeFiles/OracleCplus_C6_node.dir/rule
+
+# Convenience name for target.
+OracleCplus_C6_node: CMakeFiles/OracleCplus_C6_node.dir/rule
+.PHONY : OracleCplus_C6_node
+
+# codegen rule for target.
+CMakeFiles/OracleCplus_C6_node.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_C6_node.dir/build.make CMakeFiles/OracleCplus_C6_node.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/laurobeck/StargateOracle/build/CMakeFiles --progress-num=13,14 "Finished codegen for target OracleCplus_C6_node"
+.PHONY : CMakeFiles/OracleCplus_C6_node.dir/codegen
+
+# clean rule for target.
+CMakeFiles/OracleCplus_C6_node.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_C6_node.dir/build.make CMakeFiles/OracleCplus_C6_node.dir/clean
+.PHONY : CMakeFiles/OracleCplus_C6_node.dir/clean
+
+#=============================================================================
+# Target rules for target CMakeFiles/OracleCplus_ITUB_node.dir
+
+# All Build rule for target.
+CMakeFiles/OracleCplus_ITUB_node.dir/all:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_ITUB_node.dir/build.make CMakeFiles/OracleCplus_ITUB_node.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_ITUB_node.dir/build.make CMakeFiles/OracleCplus_ITUB_node.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/laurobeck/StargateOracle/build/CMakeFiles --progress-num=19,20 "Built target OracleCplus_ITUB_node"
+.PHONY : CMakeFiles/OracleCplus_ITUB_node.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/OracleCplus_ITUB_node.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/laurobeck/StargateOracle/build/CMakeFiles 2
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/OracleCplus_ITUB_node.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/laurobeck/StargateOracle/build/CMakeFiles 0
+.PHONY : CMakeFiles/OracleCplus_ITUB_node.dir/rule
+
+# Convenience name for target.
+OracleCplus_ITUB_node: CMakeFiles/OracleCplus_ITUB_node.dir/rule
+.PHONY : OracleCplus_ITUB_node
+
+# codegen rule for target.
+CMakeFiles/OracleCplus_ITUB_node.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_ITUB_node.dir/build.make CMakeFiles/OracleCplus_ITUB_node.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/laurobeck/StargateOracle/build/CMakeFiles --progress-num=19,20 "Finished codegen for target OracleCplus_ITUB_node"
+.PHONY : CMakeFiles/OracleCplus_ITUB_node.dir/codegen
+
+# clean rule for target.
+CMakeFiles/OracleCplus_ITUB_node.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_ITUB_node.dir/build.make CMakeFiles/OracleCplus_ITUB_node.dir/clean
+.PHONY : CMakeFiles/OracleCplus_ITUB_node.dir/clean
+
+#=============================================================================
+# Target rules for target CMakeFiles/OracleCplus_BTG_node.dir
+
+# All Build rule for target.
+CMakeFiles/OracleCplus_BTG_node.dir/all:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_BTG_node.dir/build.make CMakeFiles/OracleCplus_BTG_node.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_BTG_node.dir/build.make CMakeFiles/OracleCplus_BTG_node.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/laurobeck/StargateOracle/build/CMakeFiles --progress-num=11,12 "Built target OracleCplus_BTG_node"
+.PHONY : CMakeFiles/OracleCplus_BTG_node.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/OracleCplus_BTG_node.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/laurobeck/StargateOracle/build/CMakeFiles 2
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/OracleCplus_BTG_node.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/laurobeck/StargateOracle/build/CMakeFiles 0
+.PHONY : CMakeFiles/OracleCplus_BTG_node.dir/rule
+
+# Convenience name for target.
+OracleCplus_BTG_node: CMakeFiles/OracleCplus_BTG_node.dir/rule
+.PHONY : OracleCplus_BTG_node
+
+# codegen rule for target.
+CMakeFiles/OracleCplus_BTG_node.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_BTG_node.dir/build.make CMakeFiles/OracleCplus_BTG_node.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/laurobeck/StargateOracle/build/CMakeFiles --progress-num=11,12 "Finished codegen for target OracleCplus_BTG_node"
+.PHONY : CMakeFiles/OracleCplus_BTG_node.dir/codegen
+
+# clean rule for target.
+CMakeFiles/OracleCplus_BTG_node.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_BTG_node.dir/build.make CMakeFiles/OracleCplus_BTG_node.dir/clean
+.PHONY : CMakeFiles/OracleCplus_BTG_node.dir/clean
+
+#=============================================================================
+# Target rules for target CMakeFiles/OracleCplus_BBAS_node.dir
+
+# All Build rule for target.
+CMakeFiles/OracleCplus_BBAS_node.dir/all:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_BBAS_node.dir/build.make CMakeFiles/OracleCplus_BBAS_node.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_BBAS_node.dir/build.make CMakeFiles/OracleCplus_BBAS_node.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/laurobeck/StargateOracle/build/CMakeFiles --progress-num=3,4 "Built target OracleCplus_BBAS_node"
+.PHONY : CMakeFiles/OracleCplus_BBAS_node.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/OracleCplus_BBAS_node.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/laurobeck/StargateOracle/build/CMakeFiles 2
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/OracleCplus_BBAS_node.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/laurobeck/StargateOracle/build/CMakeFiles 0
+.PHONY : CMakeFiles/OracleCplus_BBAS_node.dir/rule
+
+# Convenience name for target.
+OracleCplus_BBAS_node: CMakeFiles/OracleCplus_BBAS_node.dir/rule
+.PHONY : OracleCplus_BBAS_node
+
+# codegen rule for target.
+CMakeFiles/OracleCplus_BBAS_node.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_BBAS_node.dir/build.make CMakeFiles/OracleCplus_BBAS_node.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/laurobeck/StargateOracle/build/CMakeFiles --progress-num=3,4 "Finished codegen for target OracleCplus_BBAS_node"
+.PHONY : CMakeFiles/OracleCplus_BBAS_node.dir/codegen
+
+# clean rule for target.
+CMakeFiles/OracleCplus_BBAS_node.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_BBAS_node.dir/build.make CMakeFiles/OracleCplus_BBAS_node.dir/clean
+.PHONY : CMakeFiles/OracleCplus_BBAS_node.dir/clean
+
+#=============================================================================
+# Target rules for target CMakeFiles/OracleCplus_BOE_node.dir
+
+# All Build rule for target.
+CMakeFiles/OracleCplus_BOE_node.dir/all:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_BOE_node.dir/build.make CMakeFiles/OracleCplus_BOE_node.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_BOE_node.dir/build.make CMakeFiles/OracleCplus_BOE_node.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/laurobeck/StargateOracle/build/CMakeFiles --progress-num=7,8 "Built target OracleCplus_BOE_node"
+.PHONY : CMakeFiles/OracleCplus_BOE_node.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/OracleCplus_BOE_node.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/laurobeck/StargateOracle/build/CMakeFiles 2
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/OracleCplus_BOE_node.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/laurobeck/StargateOracle/build/CMakeFiles 0
+.PHONY : CMakeFiles/OracleCplus_BOE_node.dir/rule
+
+# Convenience name for target.
+OracleCplus_BOE_node: CMakeFiles/OracleCplus_BOE_node.dir/rule
+.PHONY : OracleCplus_BOE_node
+
+# codegen rule for target.
+CMakeFiles/OracleCplus_BOE_node.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_BOE_node.dir/build.make CMakeFiles/OracleCplus_BOE_node.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/laurobeck/StargateOracle/build/CMakeFiles --progress-num=7,8 "Finished codegen for target OracleCplus_BOE_node"
+.PHONY : CMakeFiles/OracleCplus_BOE_node.dir/codegen
+
+# clean rule for target.
+CMakeFiles/OracleCplus_BOE_node.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_BOE_node.dir/build.make CMakeFiles/OracleCplus_BOE_node.dir/clean
+.PHONY : CMakeFiles/OracleCplus_BOE_node.dir/clean
+
+#=============================================================================
+# Target rules for target CMakeFiles/OracleCplus_HSBC_node.dir
+
+# All Build rule for target.
+CMakeFiles/OracleCplus_HSBC_node.dir/all:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_HSBC_node.dir/build.make CMakeFiles/OracleCplus_HSBC_node.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_HSBC_node.dir/build.make CMakeFiles/OracleCplus_HSBC_node.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/laurobeck/StargateOracle/build/CMakeFiles --progress-num=17,18 "Built target OracleCplus_HSBC_node"
+.PHONY : CMakeFiles/OracleCplus_HSBC_node.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/OracleCplus_HSBC_node.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/laurobeck/StargateOracle/build/CMakeFiles 2
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/OracleCplus_HSBC_node.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/laurobeck/StargateOracle/build/CMakeFiles 0
+.PHONY : CMakeFiles/OracleCplus_HSBC_node.dir/rule
+
+# Convenience name for target.
+OracleCplus_HSBC_node: CMakeFiles/OracleCplus_HSBC_node.dir/rule
+.PHONY : OracleCplus_HSBC_node
+
+# codegen rule for target.
+CMakeFiles/OracleCplus_HSBC_node.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_HSBC_node.dir/build.make CMakeFiles/OracleCplus_HSBC_node.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/laurobeck/StargateOracle/build/CMakeFiles --progress-num=17,18 "Finished codegen for target OracleCplus_HSBC_node"
+.PHONY : CMakeFiles/OracleCplus_HSBC_node.dir/codegen
+
+# clean rule for target.
+CMakeFiles/OracleCplus_HSBC_node.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_HSBC_node.dir/build.make CMakeFiles/OracleCplus_HSBC_node.dir/clean
+.PHONY : CMakeFiles/OracleCplus_HSBC_node.dir/clean
+
+#=============================================================================
+# Target rules for target CMakeFiles/OracleCplus_BOSTON_node.dir
+
+# All Build rule for target.
+CMakeFiles/OracleCplus_BOSTON_node.dir/all:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_BOSTON_node.dir/build.make CMakeFiles/OracleCplus_BOSTON_node.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_BOSTON_node.dir/build.make CMakeFiles/OracleCplus_BOSTON_node.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/laurobeck/StargateOracle/build/CMakeFiles --progress-num=9,10 "Built target OracleCplus_BOSTON_node"
+.PHONY : CMakeFiles/OracleCplus_BOSTON_node.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/OracleCplus_BOSTON_node.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/laurobeck/StargateOracle/build/CMakeFiles 2
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/OracleCplus_BOSTON_node.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/laurobeck/StargateOracle/build/CMakeFiles 0
+.PHONY : CMakeFiles/OracleCplus_BOSTON_node.dir/rule
+
+# Convenience name for target.
+OracleCplus_BOSTON_node: CMakeFiles/OracleCplus_BOSTON_node.dir/rule
+.PHONY : OracleCplus_BOSTON_node
+
+# codegen rule for target.
+CMakeFiles/OracleCplus_BOSTON_node.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_BOSTON_node.dir/build.make CMakeFiles/OracleCplus_BOSTON_node.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/laurobeck/StargateOracle/build/CMakeFiles --progress-num=9,10 "Finished codegen for target OracleCplus_BOSTON_node"
+.PHONY : CMakeFiles/OracleCplus_BOSTON_node.dir/codegen
+
+# clean rule for target.
+CMakeFiles/OracleCplus_BOSTON_node.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/OracleCplus_BOSTON_node.dir/build.make CMakeFiles/OracleCplus_BOSTON_node.dir/clean
+.PHONY : CMakeFiles/OracleCplus_BOSTON_node.dir/clean
 
 #=============================================================================
 # Special targets to cleanup operation of make.
